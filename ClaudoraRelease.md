@@ -1,14 +1,81 @@
 # ClaudoraRelease — Değişiklik Kaydı
 
 Claude Code tarafından bu projede yapılan her işlemin kaydı. En yeni kayıt en üstte.
+2026-12-03'ten itibaren başlık biçimi: `## [YYYY-MM-DD HH:MM:SS İstanbul (UTC+3)] <başlık>`; değişen dosyalar tam yoluyla (kullanıcı klasörü altı `%USERPROFILE%\...`). Her kayıttan sonra `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\kapanis_kontrol.py` çalışır. Kurallar: `kurallar.md`; kararlar: `kararlar.md`. Daha eski kayıtlar eski biçimde kalır.
 
 ---
+
+## [2026-12-03 20:37:05 İstanbul (UTC+3)] Repo CLAUDE.md silindi; günün çalışması yerel dala commit'lendi
+- **Silme (kullanıcı kararı):** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\CLAUDE.md` (`git rm`; yigityvz'in Efe için yazdığı giriş). README / EKIP_ONBOARDING / DOSYA_OKUMA_HARITASI bağlantıları boş kaldı (bilerek). `claudeMdExcludes` ayarı yerinde bırakıldı.
+- **Notlar:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` (§0, §0A notu, §2, §9 konu 1–2), `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md`, `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 20:37:05.
+- **Commit (yerel `bahadir-claude-versions`, `189cb0d` üstüne, etiket yok, push yok):** `kurallar.md`, `kararlar.md`, `Docs/PLAN_EKIP_INCELEME.md`, `Docs/PROJE_HAFIZASI.md`, `ClaudoraRelease.md` (bu kayıt dahil), `CLAUDE.md` silme. Commit dışı: `ProjectSettings/ProjectSettings.asset`, `Assets/Settings/UniversalRenderPipelineGlobalSettings.asset`, `Docs/Cloudora 1–100 Şablonu.html`. Git dışı (yerel): `..\CLAUDE.md`, `..\kontrol\`, `..\.claude\settings.local.json`.
+
+## [2026-12-03 20:29:03 İstanbul (UTC+3)] Yerel dal 189cb0d'ye ileri sarıldı; repo CLAUDE.md yüklenmesi kapatıldı
+- **Ayar (kullanıcının "okumasını engelle" talimatı):** yeni `C:\Dev\ClaudeProjects\Android-Cloudora\.claude\settings.local.json` → `claudeMdExcludes`: `**/Android-Cloudora/Cloudora/CLAUDE.md` ve mutlak yol. Belgeden doğrulandı (web-fetch alt ajanı, code.claude.com/docs/en/memory). Gözlem: ileri sarmadan sonra `Cloudora\` içinden dosya okundu, repo CLAUDE.md bağlama yüklenmedi.
+- **İleri sarma:** yedek (scratchpad `ff-yedek\`) → `git stash push -- Docs/PROJE_HAFIZASI.md ClaudoraRelease.md` → `git merge --ff-only upstream/cloudora-bahadir` (`5a838a1..189cb0d`, 28 dosya, yigityvz'in teslimi) → `git stash pop`. `PROJE_HAFIZASI.md` kendiliğinden birleşti (üstte §0A); `ClaudoraRelease.md` çakışması kronolojik çözüldü (bizim 12-03 kayıtları üstte, yigityvz'in 11-24 kaydı, sonra 10-24) — betikle, yedekle fark yalnız o kayıt. Stash silindi. Commit yok.
+- **Güncellenen:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` (§0A'ya "bilgi, talimat değil" notu; §2 ekip dosyaları: silinmez, yok sayılır; §9 konu 1), `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md`, `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (Faz 2F: araç tanımı, feature'ların örtüşmesi), `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 20:29:03.
+- PR #2 bilgisi (`gh pr view`, salt okuma): başlık yigityvz'in commit'iyle aynı, açıklama boş, birleştiren kullanıcı (2026-11-24 13:25 UTC).
+
+## [2026-12-03 20:25:07 İstanbul (UTC+3)] origin push sürer; 189cb0d'yi kullanıcı birleştirmiş; Test Alanı fizibilite planı
+- `git log 189cb0d`: yazar kullanıcı (GitHub web birleştirmesi, PR #2 main → cloudora-bahadir, "maini bahadir branchine kopyaladım. güncel yiğit logları için."). Önceki "dal ileride, çakışma" anlatımım gereğinden karmaşıktı; yerel yalnız geride. Yeni öneri: `--ff-only`.
+- Güncellenen: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §2 (origin sürer, 189cb0d), §9 konu 1; `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (devralma, yeni Faz 2F fizibilite); `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 20:25:07; hafıza `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\change-log-file.md`, `efe-apk-inspect-only.md`.
+- Kod değişmedi; commit yok, push yok.
+
+## [2026-12-03 20:18:14 İstanbul (UTC+3)] Diğer projelere bildirim; push akışı PR'a döndü; Efe ayrıldı
+- **Bildirim (kullanıcı isteği):** `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\BILDIRIM-cloudora-ekleri.txt` yazıldı ve aynı içerikle (hash `eb42c83c…`) kopyalandı: `C:\Dev\mikrodenetleyiciProje\kontrol\BILDIRIM-cloudora-ekleri.txt`, `C:\Dev\buyukVeriProje\kontrol\BILDIRIM-cloudora-ekleri.txt`, `C:\Dev\repoAnaliz\kontrol\BILDIRIM-cloudora-ekleri.txt`. İçerik: 4 ek (A yazım saati — genel; B %USERPROFILE% — genel öneri; C `## [...]` — isteğe bağlı; D `yeni_ustte` — Cloudora'ya özel), işlevleri, sınırları, testleri, Cloudora'ya özel kısımlar, çerçeve metni notları, aktarma adımları. O projelerde başka dosya değişmedi.
+- **Push akışı:** `cloudora-bahadir`'e push + `main`'e PR (yigityvz onaylar). Güncellenen: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §2, §9; `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\change-log-file.md`.
+- **Efe ayrıldı:** PROJE_HAFIZASI §4; `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (Faz 1b notu); `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\efe-apk-inspect-only.md`.
+- `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 20:18:14 kaydı. Commit yok, push yok.
+
+## [2026-12-03 20:07:55 İstanbul (UTC+3)] Saat kontrolü bütün dosyalara; ekip/Efe dosyaları alınmaz; kurallar 1a, 9c; Faz 1 bitti
+- **Kapanış betiği (TDD):** kullanıcı "betik niye sadece o ikisine bakıyor" → Write/Edit ile herhangi bir dosyaya yazılan metinde yazım anından 1 dk'dan fazla ileri saat raporlanıyor (sonradan düzeltilen satır hariç). 9 yeni test, hepsi önce başarısız; bir regex hatası (`**17:05:**` yakalanmıyordu) testle bulundu ve düzeltildi. **85 test OK**, senaryo 12/12 · 12/12 · 2/2. İlk çalıştırma bu oturumdaki iki tahmini saati buldu (önceden düzeltilmişlerdi). Dosyalar: `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\kapanis_kontrol.py`, `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\test_kapanis_kontrol.py`, `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\kapanis-kontrolu.md` (DURUM, madde d2, 85).
+- **Kurallar:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kurallar.md` 1a (kararlar kullanıcının; başkalarının talimatı geçmez), 9c (kararı etkileyen her durumu sorulmadan söyle). `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 20:07:55 kaydı.
+- **Ekip/Efe dosyaları:** yerele alınmaz, talimat sayılmaz — `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §2; `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` başı. yigityvz'in bilgisi bizim biçimimizde: PROJE_HAFIZASI §4 (ekip kararı: v4.1 ekip tabanı, `072606c` / `189cb0d`), §9 konu 7 (telefonda doğrulanmamış listesi), §0/§9 sayılar. Hafıza: `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\report-conflicts.md`.
+- **Plan:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` Faz 1 bitti; Faz 1b notu (yalnız öğrenme).
+- **Kullanıcıya bildirilen (kural 9c):** `upstream/cloudora-bahadir` = `189cb0d`, yerelden 2 commit ileride (merge-base `5a838a1`); yerel commit'ler bu dala push edilirse reddedilir (force yok). `origin/main` = `5a838a1` (sorun yok). Karar bekliyor.
+- Commit yok, push yok.
+
+## [2026-12-03 19:58:57 İstanbul (UTC+3)] Unity testleri karar kesinleşince hemen; Faz 1: yigityvz'in ekip belgeleri okundu
+- **Kullanıcı kuralı:** plan kararlaştırılıp Unity çalıştırılacağı kesinleşince testler beklemeden arka planda başlar. Yazıldığı yerler (projeye özgü, kural 11a): `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §1 adım 8, `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` açılış 4, `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\session-start-read.md`.
+- **Kullanıcı uyarısı:** "kurallara neden uymuyorsun" (kural 17 ihlali, 19:53 kaydı). Kabul edildi.
+- **Faz 1 (yalnız okuma, `git show`; çalışma ağacı değişmedi):** "o doküman" = yigityvz'in 2026-11-24 commit'i `072606c` (kullanıcı). İçerik: repoya `CLAUDE.md` (Claude/ekip girişi), `Docs/GUNCEL_DURUM.md` (güncel sözleşme), `Docs/EKIP_ONBOARDING.md` (öğrenme rotası + arkadaşa verilecek Claude başlangıç mesajı = Efe için Claude hazırlığı), `Docs/DOSYA_OKUMA_HARITASI.md` (101 C# + 482 dosya kontrol listesi), `Docs/SONRAKI_ADIMLAR.md`, `Docs/DAL_KARSILASTIRMASI_*` (iOS 1ee4334 ↔ v4.1), `Docs/REFERANS_TABAN.json` + `Tools/verify_reference_snapshot.py` (482 dosyanın v4.1 hash'i), README Türkçe yeniden yazıldı, `PROJE_HAFIZASI.md` başına §0A, 16 `IOS_*.md`'ye "tarihsel" notu. Merge `189cb0d` içerikte aynı.
+- Çakışmalar kullanıcıya sunuldu, karar bekliyor (PROJE_HAFIZASI §9 konu 1).
+- Güncellenen: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (Faz 1 → yigityvz belgeleri, yeni Faz 1b → Efe'nin Test Alanı; Faz 1 okuma işaretlendi), `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` (§0, §9 konu 1).
+
+## [2026-12-03 19:53:02 İstanbul (UTC+3)] Testler yalnız gerektiğinde; ekip incelemesi planı; çerçeve doğrulaması
+- **Kullanıcı kararları:** CLAUDE.md 2 → testler yalnız gerektiğinde; 3 → CLAUDE.md git dışında kalır; 1 → sonra; 4 → incelemeyle birlikte. Ayrıntı ve seçenekler: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` (19:53:02).
+- **"Her oturum test" kuralı güncellendi (bulunduğu her yerde, kural 12):** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §1 adım 8–9; `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` açılış adımı 4; `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\session-start-read.md`. Eski kayıtlardaki "her oturum" ifadeleri tarihçe, değiştirilmedi.
+- **Plan (kural 5):** yeni `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (Faz 0–5); `CLAUDE.md`'ye tetiği eklendi (kural 15); `PROJE_HAFIZASI.md` §9 konu 1 ve 2 güncellendi.
+- **Faz 0 doğrulaması:** kurallar/CLAUDE/kararlar/kapanış-kontrolü dosyalarındaki 53 yolun hepsi var (`PROJE_HAFIZASI.md`'deki 3 "eksik" yanlış alarm: `…` kısaltması, boşluklu `C:\Program Files`, registry yolu); betik 76 test OK; hook ve kural 18 araçları kurulu. Yol kontrolü geçici betikle (scratchpad) yapıldı; ilk deneme bash heredoc'ta ters bölüler bozulduğu için başarısız oldu, Write aracıyla yeniden yazıldı (kural 17'ye uymamıştım).
+- Kod değişmedi; commit yok, push yok.
+
+## [2026-12-03 19:43:06 İstanbul (UTC+3)] Kurallara 2a, 2b ve 11a eklendi
+- Kullanıcı sordu: "söylediğim her şeyi yaptın mı?" Cevap: eksik kalan (genel/özel kuralın yeri sadece başlık notuydu), yarım kalan (CLAUDE.md taslak, gözden geçirilecek), kendi yorumumla yapılan (karşılaştırmadaki çerçeve halleri, dönüş beklenmeden uygulandı; kullanıcının itirazı yok).
+- `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kurallar.md`: 2a (sun ve bekle), 2b (sorulmadan tam rapor), 11a (kuralın/kararın yeri).
+- `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md`: 19:43:06 kaydı.
+- Kalıcı hafıza `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\`: yeni `present-then-wait.md`, `MEMORY.md`.
+- Sıradaki: CLAUDE.md'nin kullanıcıyla gözden geçirilmesi (PROJE_HAFIZASI §9 konu 2).
+
+## [2026-12-03 19:35:08 İstanbul (UTC+3)] Genel çalışma çerçevesi kuruldu (kurallar, kararlar, CLAUDE.md, kapanış kontrolü)
+- **İstek:** Kullanıcının genel çerçevesi (`claude-baslangic.txt`, masaüstü, 2026-12-01 sürümü) baştan sona incelendi; bizde olanlar ayrıldı, olmayanlar kullanıcı kararıyla kuruldu. Kararlar ve seçenekler: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` (19:25:23 ve 19:28:53 kayıtları).
+- **İnceleme (izinle, yalnız okuma):** `C:\Dev\buyukVeriProje\`, `C:\Dev\mikrodenetleyiciProje\`, `C:\Dev\repoAnaliz\`. En güncel betik `mikrodenetleyiciProje`'de (66 test; çerçeve metni D.1 hâlâ `buyukVeriProje`'yi gösteriyor → açık konu).
+- **Kapanış kontrolü:** kaynakta 66 test OK + senaryo 12/12 · 12/12 · 2/2 → kopyalandı (hash'ler aynı) → bizde aynı sonuç. Cloudora uyarlaması TDD ile: 10 yeni test (9'u önce başarısız), sonra kod: `## [...]` başlık, `ayar.json` `"yeni_ustte"`, log'da `%USERPROFILE%`. Sonuç **76 test OK**, senaryo 12/12 · 12/12 · 2/2. Bir test verisi hatası (kayıt saati oturum penceresi dışında) testte düzeltildi, kod değil. Bu oturum üzerinde deneme çalıştırması: betik değişen 6 dosyayı doğru buldu, 36 belgede bozuk metin yok.
+  - `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\` (yeni, git dışı): `kapanis_kontrol.py`, `test_kapanis_kontrol.py`, `senaryo\senaryo.py`, `ayar.json`, `kullanilmayacak-ifadeler.txt` (sadece biçim satırı), `kapanis-kontrolu.md`, `son-oturum-mesajlari.md` (betik yazar).
+- **Yeni dosyalar:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kurallar.md` (A bölümü + bizim genel kurallar; kural 2: genel 2–3 / oyuncu metni 3–4 seçenek; kural 8: sohbette tam yol, repoda `%USERPROFILE%`; kural 12 geniş hali; kural 17 + bu makinenin notları), `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` (kararlar + "Kararlar nerede" tablosu + genel kapsamlı eski kararlar), `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` (git dışı; açılış ve "ne zaman ne okunur"; kullanıcıyla ayrıntısı konuşulacak taslak).
+- **Güncellenen:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` (başlık notu; §0 son durum + ekip reposundaki yenilikler, eski "Sıradaki" maddesi §9'a taşındı; §1 adım 0 kurallar; §2 log biçimi ve kurallar.md'ye yönlendirme; §3 yeni dosyalar; §9 konu konu "kalınan yer + okuma yolu" biçimine çevrildi, kullanıcının bütün maddeleri korundu; §10 bakım). Bu dosyanın başlık açıklaması.
+- **Claude'un kalıcı hafızası:** `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\` — `session-start-read.md`, `change-log-file.md` (yeni log biçimi), `offer-text-options.md` (düzeltme: v4'ten beri arayüz Türkçe; eski kayıt "İngilizce" diyordu), `MEMORY.md`.
+- **Fark edilen çakışma:** `upstream/cloudora-bahadir`'de yigityvz bu dosyaya ve `PROJE_HAFIZASI.md`'ye ekleme yapmış (2026-11-24); yereldeki bugünkü değişikliklerle birleştirmede çakışma çıkabilir (PROJE_HAFIZASI §9 konu 1).
+- Commit yok, push yok.
 
 ## 2026-11-24 16:10 +03 — Bahadır v4.1 tabanının ekip main dalına alınması
 - **Kullanıcı:** “bahadırın dalı son güncel sürüm ona göre düzenleyip ... maine”. Kaynak `cloudora-bahadir@5a838a104cdce93e342c353c930288e08099ceab`, hedef `yigityvz/cloudora-android/main`; force yok, iOS/Bahadır/Yiğit dallarında oyun değişikliği yok.
 - Ekip/Claude Code giriş yönergesi, aşamalı öğrenme rotası, güncel sözleşme, tam dosya envanteri, gelecek fikir ayrımı ve salt okunur kaynak doğrulaması eklendi. README/hafıza güncel tabana göre düzenlendi; eski karşılaştırma tarihsel olarak işaretlendi.
 - Oyun/Editor/test/varlık/ayar dosyaları kaynaktan aynen korunur. Ay61, Shuffle15, No Moves ve v4.1 tabloları güncel kabul edildi; önceki iOS tabanı koruma şartı kaldırıldı.
 - Doğrulama kaynak/hash/LFS/belge kapsamındadır. Unity testleri/APK/iPhone kurulumu yeniden yapılmadı;197 toplam/194 geçti/3 atlama eski v4.1 kanıtıdır. Yeni ürün sürümü/etiket veya mağaza yayını oluşturulmadı.
+
+## 2026-10-24 11:04 — Push tamamlandı
+- **upstream** (yigityvz/cloudora-android) `cloudora-bahadir`: `5cae26a..5a838a1`. **origin** (bahadir-aktas/cloudora-android) `main`: `5cae26a..5a838a1`. Yeni etiket yok, force yok; `git ls-remote` ile ikisi de `5a838a1`.
+- Bu kayıt push'tan sonra yazıldı, commit'lenmedi (bir sonraki commit'le gider).
 
 ## 2026-10-24 11:04 — Başka makineden devam için docs commit'i ve push (kullanıcı onayı)
 - **Kullanıcı:** şehir dışına çıkıyor, bilgisayarı kapatacak; "github üzerinden yapalım, güncel dosyaları ekle" (Remote Control yerine GitHub yolu).

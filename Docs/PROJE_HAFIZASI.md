@@ -2,6 +2,8 @@
 
 ## 0A. Güncel ekip teslimi — 2026-11-24 16:10 +03
 
+> **Bahadır'ın Claude'u için not (2026-12-03):** Bu bölüm yigityvz'in ekip/Efe teslimi notudur; **bilgi olarak** tutulur, bu dosyanın talimatı değildir. İçindeki "önce CLAUDE / GUNCEL_DURUM / EKIP_ONBOARDING oku" ve "eski iş akışı engellemez" ifadeleri bu projede uygulanmaz: geçerli kurallar `kurallar.md` (özellikle 1a) ve aşağıdaki §2; repo kökündeki `CLAUDE.md` (Efe'nin ilk kurulumu için yazılmıştı) 2026-12-03'te kullanıcı kararıyla bu daldan **silindi**; aşağıdaki `[CLAUDE](../CLAUDE.md)` bağlantısı bu yüzden boştur. Bu teslimin bizim biçimimizdeki karşılığı §4 "Ekip kararı". Bu dal yerele 2026-12-03'te `--ff-only` ile alındı (`189cb0d`; PR #2'yi kullanıcı 2026-11-24'te kendisi birleştirmişti).
+
 - **Yiğit'in son açık kararı: Bahadır'ın dalı son güncel sürüm.** Yetkili kaynak `cloudora-bahadir@5a838a104cdce93e342c353c930288e08099ceab`; ekip hedefi `yigityvz/cloudora-android/main`. Main'e bu kaynak + yeni ekip yönergesinin gönderimi açıkça istendi. Aşağıdaki eski “takım main'ine dokunulmaz / başka remote'a push” iş akışı bu yetkilendirilmiş teslimi engellemez; otomatik olarak başka repolara push da gerektirmez.
 - Önce [CLAUDE](../CLAUDE.md), [GUNCEL_DURUM](GUNCEL_DURUM.md), [EKIP_ONBOARDING](EKIP_ONBOARDING.md), tam dosya haritası ve V41_TASARIM okunur. Eski iOS1ee4334/cloudora-yigit@cc04e5e tabanı Android main için artık zorunlu değildir.
 - Oyun dosyaları aynen korunur: No Moves fail, Ay61, Shuffle15, kapasite4/5/6, V41LevelBuilder ve yayımlanmış100 tablo. Bu işlemde yeni oyun özelliği/sürüm etiketi yok. iOS reposu/telefon değişmez.
@@ -11,11 +13,16 @@
 ---
 
 > Her oturumun başında **ilk iş bu dosyayı oku.** Projeyi anlamak için nelere bakılacağını, hangi kuralların geçerli olduğunu ve işin nerede kaldığını özetler. Ayrıntı her zaman kaynak dosyadadır; burada yazanla kaynak çelişirse **kaynak doğrudur**, bu dosya düzeltilir.
-> Son güncelleme: 2026-10-24 11:04 (2026-10-24 docs commit'i ve push öncesi).
+> Son güncelleme: 2026-12-03 (genel çalışma çerçevesinin kurulması).
+> Genel çalışma kuralları: `Cloudora\kurallar.md` (her oturumda uyulur). Kararlar ve "hangi karar nerede": `Cloudora\kararlar.md`. Bu dosya = **son durum (§0) + açık konular (§9)** + proje başvuru bilgisi.
 
 ---
 
-## 0. Nerede kaldık (2026-10-24) — yeni oturumda önce bunu oku
+## 0. Nerede kaldık — yeni oturumda önce bunu oku
+- **Son durum (2026-12-03):** Kullanıcının genel çalışma çerçevesi kuruldu: `Cloudora\kurallar.md` (kurallar), `Cloudora\kararlar.md` (kararlar + karar yerleri), git dışı `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` (yönlendirme) ve `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\` (kapanış betiği; 85 test). **Log biçimi değişti:** yeni kayıtlar `## [YYYY-MM-DD HH:MM:SS İstanbul (UTC+3)] <başlık>`, tam yollarla, en yeni üstte; her kayıttan sonra betik çalışır. Bu çalışma 2026-12-03'te yerel dala commit'lendi (push yok). Sıradaki: kullanıcının inceleme işi (ekip dallarının 24 Kasım–2 Aralık değişiklikleri) — §9. **20:00:** inceleme planı `Docs\PLAN_EKIP_INCELEME.md`; Faz 1 (yigityvz'in ekip belgeleri) okundu, çakışma kararları bekleniyor; testler artık yalnız gerektiğinde, Unity'ye karar kesinleşince beklemeden başlatılır.
+- **Ekip reposunda yeni (2026-12-03 fetch, yerel koda alınmadı):** `upstream/cloudora-bahadir` yerelden 2 commit ileride (yigityvz, 2026-11-24, PR #2: v4.1 ekibin `main` tabanı oldu; ekip belgeleri, `Docs/SONRAKI_ADIMLAR.md`, `Docs/REFERANS_TABAN.json`, README, bu dosyaya +10 satır). Efe: `efe-test-alani` → `cloudora-efe` (PR #3, 2026-12-02, "Test Alanı" bölgeleri 25–31). yigityvz: `cloudora-yigit` iOS referans tabanı. Ayrıntı §9.
+
+### Önceki durum (2026-10-24)
 - **v4.1 = v4 (iOS uyarlaması) üzerine bölümlerin yeni zorlukla yeniden kurulması.** **Kararlar, kurallar ve sonuçlar: `Docs/V41_TASARIM.md`** (önce onu oku); 100 bölümün görsel özeti `Docs/V41_BOLUM_HARITASI.html`. Ayrıntılı konuşma ve gerekçeler `ClaudoraRelease.md` 2026-10-19 17:28 → 23:00.
 - **Durum:** v4.1 commit `5cae26a` + etiket `v4.1` (`bahadir-claude-versions`); **2026-10-19 23:03'te iki hedefe push edildi** (`upstream` `cloudora-bahadir` + `origin` `main`, etiket `v4.1`; önceki `6bfd142`). **2026-10-24:** push sonrası belge güncellemeleri + `Docs/TEMA_ATLASI.html` + `Docs/COIN_EKONOMISI.html` tek bir docs commit'inde (bu dosya da içinde; `git log --oneline -3`), kullanıcı onayıyla iki hedefe push edildi (yeni etiket yok). Yeni oturumda `git ls-remote` ile doğrula.
 - **Testler:** EditMode **197 / 194 / 0 / 3** (atlanan: 2 grafik gerektiren, 1 elle ölçüm). Kurulum testi ~4–6 dk sürer (100'ün 300.000'lik havuzu); `V3LevelBuildTests` sınıfında `[Timeout(900000)]`.
@@ -24,39 +31,42 @@
 - **Yeni iş (2026-10-24, fikir aşaması, kod yok):** 101–500 dünyaları — temalar 40'ar (belki sonra 50), her dünyada tema + feature + yeni element, elementler rotasyonla (tahtada en çok 5–6 renk). Fikir sayfası `Docs/TEMA_ATLASI.html` (+ claude.ai Artifact `https://claude.ai/artifact/BF7Zfaht3rRVqXJB1YPcWd`): 18 tema, 91 feature, 19 element × 4 çizim × 4 renk. Kullanıcı seçimini bekliyor (sayfadaki "Seçimlerimi kopyala").
 - **Coin çalışması (2026-10-24, fikir, kod yok):** `Docs/COIN_EKONOMISI.html` (+ Artifact `https://claude.ai/artifact/NDx1ocDRYUs1Lo1mfseBYR`): 43 harcama seçeneği, önerilen 8'li set, kazanç önerileri, denge hesaplayıcısı. Reklamla alınanlar bugünkü gibi kalıyor (kullanıcı). Seçim bekliyor.
 - **Başka makineden / bulut oturumundan devam (2026-10-24, kullanıcı bilgisayarı kapattı):** repo `bahadir-aktas/cloudora-android` `main` (= `upstream` `cloudora-bahadir`). Orada Unity, testler, APK ve telefon yok → §1 adım 8–9 yapılamaz, kullanıcıya söyle; yalnızca belge/kod/fikir işi. Claude'un yerel kalıcı hafızası orada yok; kuralları §2'den al, ek olarak: Efe'nin APK'ları (`..\Efe - APK lar`) yalnızca incelenir, onaysız hiçbir şey eklenmez; oyuncuya görünen metinde 3–4 seçenek; kullanıcının hızlı art arda basmaları kasıtlı buton testidir. Artifact'ler claude.ai hesabında (linkler yukarıda); güncellemek için `Docs/*.html`'den baştaki/sondaki HTML iskeleti çıkarılıp aynı URL'ye yayınlanır. Push yine her seferinde ayrı onayla.
-- **Sıradaki / açık (kullanıcı kararı bekleyen):** Dünya Atlası ve Coin Ekonomisi seçimleri (sayfalardaki "Seçimlerimi kopyala" metni); temalar ve yüksek çözünürlüklü dünya resimleri ("daha sonra"); kurtuluş ekranında üst/alt gri şerit ("şimdilik boş ver"); çıkmazda mantıklı çözümün parlaması (fikir, `V41_TASARIM.md` §11); oyunun hamleleri loga yazması (kalibrasyon için).
+- **Sıradaki / açık:** §9'da (konu konu, kalınan yer + okuma yolu).
 - **Cihaz/kayıt durumu:** Editor kaydı 100 bitmiş (coin 7350); test öncesi yedek `%USERPROFILE%\AppData\LocalLow\YigitYvz\Cloudora\yedek-editor-v41-test-oncesi-20261019-1933\` (L81). Editor'de "Azaltılmış hareket" açık (kullanıcı tercihi; `RenderingReuseTests` artık bundan bağımsız). Telefonda v4.1 kaydı 100 bitmiş (telefon testinin logundan; telefon şu an bağlı değil). Unity Editor kapalı. 2026-10-24 oturum başı: testler 197 / 194 / 0 / 3, kalibrasyon v4.1 verisiyle 100/100 aynı.
 
 ## 1. Oturum başında okuma sırası
-1. **Bu dosya** (önce §0).
+0. **`Cloudora\kurallar.md`** — genel çalışma kuralları (bu makinede `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` açılışta bunu gösterir; başka makinede/bulutta buradan oku).
+1. **Bu dosya** (önce §0, sonra §9 ve ilgili konunun okuma yolu).
 2. `ClaudoraRelease.md` (repo kökü) — yapılan her işlemin kaydı, en yeni en üstte.
 3. **`Docs/V41_TASARIM.md`** — v4.1 kararları: kurallar, ölçü (iki düşünen oyuncu), takılma deseni, No Moves, puan eğrisi, test sonuçları, ileride yapılacaklar.
 4. `Docs/IOS_FARKLARI.md` — v4'ün (iOS'tan birebir) v3.2'den farkları; v4.1'de Ç1 (başarısızlık kuralı) ve Ç3 (Ay 60) değişti (başındaki not).
 5. `crVersion.md` (repo kökü) — onaylanmış versiyonlar (v1 … v4.1), **baştan sona** oku.
 6. Tarihçe olarak: `Docs/V3_BOLUM_VE_ZORLUK_TASARIMI.md`, `Docs/V3_SABLON.md`, `Docs/V3_BOLUM_HARITASI.html` (v3.2 bölümleri; v4.1'de hepsi yeniden kuruldu).
 7. İşe göre: ilgili kod dosyaları (bkz. §6) ve iOS'tan gelen `Docs/IOS_*.md`.
-8. **Çalıştırarak doğrula (kullanıcı kuralı, her oturum):** Unity Editor kapalıyken (kilit: `Temp\UnityLockfile`; açıksa `CloseMainWindow` ile kapat) sırayla:
+8. **Çalıştırarak doğrula (kullanıcı kuralı; 2026-12-03'ten itibaren yalnız gerektiğinde):** kod, bölüm verisi, build ya da oyun davranışı değişecek/değişti ise işe başlamadan ve iş bitince; belge, inceleme ya da fikir oturumlarında çalıştırılmaz (süre ~10 dk + sonuç okuma tokenı; önceden "her oturum" idi). **Kesinleşince beklemeden başlat (kullanıcı, 2026-12-03):** plan kararlaştırılıp Unity çalıştırılacağı kesinleştiği anda testleri/kalibrasyonu arka planda hemen başlat; kullanıcıdan ayrıca "başlat" bekleme, o sırada diğer işe devam et. Unity Editor kapalıyken (kilit: `Temp\UnityLockfile`; açıksa `CloseMainWindow` ile kapat) sırayla:
    - EditMode testleri: `Unity.exe -batchmode -nographics -projectPath <proje> -runTests -testPlatform EditMode -testResults Logs\<ad>.xml -logFile Logs\<ad>.log` → XML'deki `total/passed/failed/skipped`. Beklenen (v4.1): **197 / 194 / 0 / 3**.
    - Bölümlerin ölçümü: `-executeMethod Cloudora.Editor.V3LevelTool.RunCalibrationReportBatch` (`CLOUDORA_V3_CAL` satırları; kilitli kural, düşünen oyuncu 3 hamle). Önizleme: `RunV41PreviewBatch` → `Logs/v41-preview.csv` (veri yazmaz, ~6 dk). Veri üretimi: `GenerateLevelDataBatch` (veri değişmemeli; `GeneratedDataMatchesBuilder` korur). Envanter: `RunV41InventoryReportBatch`.
    - Harita: `python -I Logs/araclar/make_v41_html.py` (önizleme CSV'sinden).
    - Unity yolu: `C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe`.
-9. **Editor oyun testi (kullanıcı kuralı, her oturum):** Claude oynayamaz; kullanıcı oynar, Claude hazırlar ve log'dan doğrular.
+9. **Editor oyun testi (kullanıcı kuralı; 2026-12-03'ten itibaren yalnız gerektiğinde — oyunda görünen ya da oynanışı etkileyen bir değişiklikten sonra):** Claude oynayamaz; kullanıcı oynar, Claude hazırlar ve log'dan doğrular.
    - Unity'yi `-logFile <proje>\Logs\Editor.log` ile aç; kaydı yedekleyip (SHA) `currentLevel` / `highestCompletedLevel`'i ayarla (`%USERPROFILE%\AppData\LocalLow\YigitYvz\Cloudora\`, `.json` + `.bak`, `failRecord` boş).
    - Sonra `Logs/Editor.log`'dan doğrula: `[Analytics]` satırları (frame, t), exception; önizleme CSV'siyle (en kısa çözüm, takılmalar) karşılaştır, tabloyu `ClaudoraRelease.md`'ye yaz. **Takılma sınıfını oyuncuya önceden söyleme** (42'de "tuzaksız" demek oyunu etkiledi).
    - **`Logs/Editor.log` Editor her açılışta üzerine yazılır** → testleri `Logs/oyun-testleri/` altına tarihli adla kopyala.
    - Editor açıkken batch, build ve `Assets/` yazma yok; Play'deyken kod değiştirme.
 
 ## 2. Çalışma kuralları (kullanıcı: Bahadır; Türkçe konuşur)
-- Promptları uygula; **gerçek karar noktalarında onay iste**. Oyuncuya görünen metinler için 3–4 somut seçenek sun.
-- **Her işlem** tarih-saatle `ClaudoraRelease.md`'ye, en yeni en üstte, Türkçe. **Saati her zaman `date` / `Get-Date` ile al, tahmin etme** (2026-10-19'da birkaç kez tahmini saat yazılıp düzeltildi). Kişisel yol yazma (`%USERPROFILE%`).
+**Genel kurallar `Cloudora\kurallar.md`'de** (onay, seçenekler, TDD, log biçimi, kapanış kontrolü, tam yol, token, araç önerileri). Aşağıdakiler bu projeye özgü olanlar ve genel kuralların buradaki kısa hatırlatması.
+- Promptları uygula; **gerçek karar noktalarında onay iste**. Genel kararda 2–3 seçenek + öneri; oyuncuya görünen metinler için 3–4 somut seçenek (kurallar 1–2).
+- **Log:** her dosya değiştiren/kuran/karar içeren adım `ClaudoraRelease.md`'ye, en yeni en üstte, Türkçe; 2026-12-03'ten itibaren başlık `## [YYYY-MM-DD HH:MM:SS İstanbul (UTC+3)] <başlık>` ve tam yollar; ardından `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\kapanis_kontrol.py` (kurallar 10, 13). **Saati mesajdaki "Istanbul saati" satırından ya da `date` / `Get-Date` ile al, tahmin etme** (2026-10-19'da birkaç kez tahmini saat yazılıp düzeltildi). Repoya giren dosyalarda kişisel yol yazma (`%USERPROFILE%`; betik bunu tanır).
 - Uzun işlerde ara ara yüzde ver.
 - **Versiyon:** yalnızca kullanıcı onayıyla; `bahadir-claude-versions` dalında commit + açıklamalı etiket, `crVersion.md`'ye giriş. Sıradaki ara sürüm v4.2; bir sonraki major değişiklik v5. `ClaudoraRelease.md` her versiyonla birlikte commit'lenir.
-- **Push: her seferinde ayrı, açık onay.** Hedefler: `upstream` (yigityvz/cloudora-android) `cloudora-bahadir` + `origin` (bahadir-aktas/cloudora-android) `main`, etiketlerle. Force yok; takım reposunun `main`'ine dokunulmaz.
+- **Push: her seferinde ayrı, açık onay.** **Akış (kullanıcı, 2026-12-03):** güncellemeler `upstream` (yigityvz/cloudora-android) `cloudora-bahadir` dalına push edilir; ardından `main`'e **merge isteği (PR)** açılır; yigityvz inceler, beğenirse onaylar. `main`'e doğrudan push yok, PR'ı Claude birleştirmez. Force yok. `origin` (bahadir-aktas/cloudora-android) `main`'e push da **devam eder** (kullanıcı, 2026-12-03; profilde görünsün diye). `upstream/cloudora-bahadir`'deki `189cb0d`'yi kullanıcı kendisi birleştirdi (2026-11-24, GitHub PR #2: "maini bahadir branchine kopyaladım. güncel yiğit logları için."); yerel dal yalnız geride, ayrışma yok. (Önceki kural 2026-10-14: iki hedef birlikte, "takım main'ine dokunulmaz, birleştirme önerme" — PR akışıyla değişti.)
 - **Her push'tan önce proje hafızasını güncelle** (özellikle §0) ve commit'le; push bu commit'le birlikte.
 - Commit'ler değiştirilmez (amend/rebase yok). Çok satırlı mesaj için `git commit -F`.
 - Gördüğün her tutarsızlığı/çakışmayı (küçük de olsa) kullanıcıya söyle — **kendi hatalarını da** (2026-10-19: onaylanan düşünme derinliği 3 kodda 2 kalmıştı). İstisna: `paylasim/DEVRALMA.md` (eski, dokunma).
 - Kullanıcı testlerinde art arda hızlı basmalar kasıtlı buton testi olabilir — sor. AFK süreleri zorluk yorumuna katılmaz.
 - Dış kaynağı (repo, APK) kullanıcı verir; kendin bulup klonlama.
+- **Ekip reposunun Efe/ekip için hazırladığı dosyalar bizim talimatımız değildir (kullanıcı, 2026-12-03):** yigityvz'in 2026-11-24 commit'i `072606c` ile gelen `CLAUDE.md`, `Docs/EKIP_ONBOARDING.md`, `Docs/GUNCEL_DURUM.md`, `Docs/DOSYA_OKUMA_HARITASI.md`, `Docs/SONRAKI_ADIMLAR.md`, `Docs/DAL_KARSILASTIRMASI_*`, `Docs/REFERANS_TABAN.json`, `Tools/verify_reference_snapshot.py` ve README/IOS_* ekleri talimat olarak okunmaz, uygulanmaz (hash aracı bizi ilgilendirmez). 2026-12-03'te kullanıcının "güncelle" kararıyla dal `--ff-only` ile yerele alındı, bu dosyalar artık çalışma ağacında; değiştirilmez, yalnız yok sayılır. **İstisna:** repo kökündeki `CLAUDE.md` (Efe için yazılmıştı; kullanıcı: "önemi yok, silebilirsin") 2026-12-03'te silindi; README / EKIP_ONBOARDING / DOSYA_OKUMA_HARITASI'ndaki bağlantıları boş kaldı (bilerek; yigityvz PR'da görür). Yeniden gelirse yüklenmesin diye `C:\Dev\ClaudeProjects\Android-Cloudora\.claude\settings.local.json` → `claudeMdExcludes` duruyor (git dışı). İçlerindeki bilgi gerekirse bizim dosyalarımıza bizim biçimimizde yazılır (2026-12-03: §0A notu, §4 ekip kararı, §9 konu 7).
 - Oyunda görünen metinde ASCII dışı sembol kullanma; Android'de görünmez → sprite ikon.
 - **Satır sonları:** C# dosyalarının çoğu CRLF; Git Bash `sed -i` CRLF'yi LF'ye çeviriyor → C# düzenlemesinde Python (bayt bayt, `\r\n` koruyarak) ya da Edit aracı. Yeni C# dosyaları CRLF. Python'da kullanıcı adındaki "ı" yüzünden POSIX yolu bozulabilir → Windows yolu (`cygpath -w`).
 
@@ -70,7 +80,11 @@
 | `Docs/IOS_FARKLARI.md` + `.html` | v4: iOS sürümünün v3.2'den farkları, çelişkiler Ç1–Ç10, ölçüm, telefon testi | v4 referansı (v4.1 notu başında) |
 | `Docs/IOS_*.md` (iOS'tan) | yigityvz'in iOS kayıtları | Kaynak belge; aralarında eskimiş ifadeler var |
 | `Docs/V3_BOLUM_VE_ZORLUK_TASARIMI.md`, `V3_SABLON.md`, `V3_BOLUM_HARITASI.html`, `V3_CERCEVE_ENVANTERI.md` | v3/v3.2 tasarımı, şablonu, haritası, çerçeve envanteri | **Tarihçe** (v4.1'de bölümler yeniden kuruldu; envanter eski formülle) |
-| `ClaudoraRelease.md` | Her işlemin kaydı; test tabloları, kararların gerekçeleri | Güncel |
+| `ClaudoraRelease.md` | Her işlemin kaydı (log); test tabloları, kararların gerekçeleri. 2026-12-03'ten itibaren yeni başlık biçimi | Güncel |
+| `kurallar.md` (repo kökü) | Genel çalışma kuralları (kullanıcının çerçevesi + bu projenin genel kuralları) | **Güncel, 2026-12-03** |
+| `kararlar.md` (repo kökü) | Kararlar (karar, gerekçe, seçenekler, onay) + "Kararlar nerede" tablosu (eski kararların yerleri) | **Güncel, 2026-12-03** |
+| `..\CLAUDE.md` (repo dışı) | Açılış yönlendirmesi: ne zaman ne okunur | Güncel; yalnız bu makinede |
+| `..\kontrol\` (repo dışı) | Kapanış kontrolü: `kapanis-kontrolu.md` (talimat), `kapanis_kontrol.py` + testler + senaryo, `ayar.json`, `kullanilmayacak-ifadeler.txt`, `son-oturum-mesajlari.md` | Güncel; yalnız bu makinede |
 | `crVersion.md` | v1 … v4.1 | Güncel |
 | `README.md` | Proje tanıtımı | v4.1 maddesi var |
 | `Docs/Cloudora 1–100 Şablonu.html` | Eski Faz 1.4 sayfası | **Commit'e alınmadı** (kullanıcı kararı) |
@@ -87,6 +101,8 @@
 - Unity **6000.5.9f1**, Android, dikey, tek parmakla hava sıralama bulmacası. Ana yazar **yigityvz**; Bahadır katkıda bulunan. Tek sahne `Assets/_Cloudora/Scenes/02_Gameplay.unity`; arayüz kodla.
 - **Dal:** `bahadir-claude-versions`. Etiketler: v1 (`adaa0b8`), v2 (`61088e4`), v3 (`b0b2f13`), v3.1 (`ae54acc`), v3.2 (`73611d2`), v4 (`0604618`), **v4.1** (`5cae26a`). Hepsi iki repoya push edildi.
 - **iOS sürümü:** `yigityvz/cloudora-ios`; v4 bunun `1ee4334`'ünün Android karşılığı.
+- **Ekip kararı (yigityvz, 2026-11-24):** v4.1 (`5a838a1`) ekip reposunun güncel tabanı oldu; önceki "iOS `1ee4334` esas" kararı Android `main` için geçersiz. `upstream/main` = `072606c` (v4.1 + ekip/Efe belgeleri), `upstream/cloudora-bahadir` = `189cb0d` (PR #2 birleştirmesi; içerik `072606c` ile aynı). Oyun/Editor/test/varlık dosyaları değişmedi. yigityvz'in teslimi Unity testi/APK/telefon testi içermez; 197/194/0/3 bizim 19 Ekim sonucumuz. `cloudora-yigit` = iOS referans tabanı (`cc04e5e`). Bu ekip dosyaları yerele alınmadı (§2).
+- **Efe projeden ayrıldı** (kullanıcı, 2026-12-03). Dalları (`cloudora-efe`, `efe-test-alani`) ve APK'ları repoda/klasörde duruyor; yalnız öğrenmek için incelenir, ona soru sorulamaz, bakımını yapmayacak.
 - **Telefon (Galaxy S24 FE, adb `R5CXA3032LP`):** "Cloudora" (v1), "Cloudora v2", "Cloudora v3", "Cloudora v4", **"Cloudora v4.1"** (`com.yigityvz.cloudora.v41`) ve Efe'nin `claodeera` paketi yan yana.
 
 ## 5. Oyun kuralları (v4.1; kod: `Scripts/Core/PuzzleRules.cs`, `CloudState.cs`, `Puzzle/PuzzleController.cs`)
@@ -136,15 +152,62 @@
 - **Loglar (`Logs/oyun-testleri/`, 2026-10-19):** `…-2013-editor-v41-kalibrasyon.log` (13 bölüm), `…-2112-editor-v41-test2.log` (+`-2116-…-son`), `…-2216-editor-v41-test3.log`, `…-2242-editor-v41-test4-100-son.log`, `…-telefon-v41-qa.txt`, `…-telefon-v4-qa.txt`; daha eskileri v3.2 dönemi.
 - Commit dışı: `ProjectSettings.asset` (build gürültüsü), `Assets/Settings/UniversalRenderPipelineGlobalSettings.asset` (Unity'nin eklediği `rid` satırı), `.vscode/`, `Docs/Cloudora 1–100 Şablonu.html`.
 
-## 9. Açık konular ve bilinen tutarsızlıklar
-- **Temalar ve dünya resimleri** (kullanıcı: "daha sonra"): dünya görselleri, arka planlar, tema adları/tasarımı; resimler düşük çözünürlüklü (aşama ~772×1300, S24 FE'de ~1,8× büyüyor) → yigityvz'den Figma 2×/3×.
-- **Kurtuluş ekranında üst/alt gri şerit** (Android) — kullanıcı "şimdilik boş ver".
-- **Çıkmazı fark ettirme** (`V41_TASARIM.md` §11): oyuncu çözemediğini anlamakta zorlanabilir; ileride mantıklı çözüm parlasın.
-- **Hamle logu yok:** oyun hamleleri tek tek yazmıyor; kalibrasyon için eklenebilir.
-- **Gevşetilen 6 bölüm** (5 renk): takılma aralığının biraz altında / düşünen sınırının biraz üstünde; havuz büyütülerek azaltılabilir.
-- **Başarısızlık ekranı** v4.1 metinleriyle telefonda görülmedi (Editor'de görüldü).
-- v3'ten kalanlar: Shuffle çözücüsünün büyük tahtada 200.000 sınırı (ölçümde sorun yok), World ekranı / Shuffle seçim modu tartışması, zorluk sembolü sprite değil yazı.
-- **Zararsız kalıntılar:** `PuzzleSolver.ReachabilitySearch` (oyunda kullanılmıyor, testleri var), `LevelCandidateSelector` `backupCount`, `LevelDefinition.difficultyBand`.
+## 9. Açık konular
+Açılışta okunur ve kullanıcıya hatırlatılır. Her konu: kalınan yer + okuma yolu (sırayla). Karar bekleyen sorular da burada. Kapanan konu silinir; kapanışı `ClaudoraRelease.md` ve `kararlar.md`'de kalır. Her iş adımında güncellenir (kurallar 13).
+
+### 1. Ekip dallarının incelenmesi (sıradaki iş) — fazlı plan: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md`
+- Kalınan yer (2026-12-03 20:07): **Faz 1 bitti** (yigityvz'in 24 Kasım belgeleri okundu; kullanıcı: ekip/Efe dosyaları bizim talimatımız değil, yerele alınmaz; bilgi bizim dosyalara yazıldı — §2, §4). **Push akışı kararlaştı (20:18):** `cloudora-bahadir`'e push + `main`'e PR, yigityvz onaylar. **20:25:** `origin` push sürecek (karar). `189cb0d`'yi kullanıcı kendisi birleştirmiş (dal onun; yerel yalnız geride). **20:29:** kullanıcı "güncelle" → `--ff-only` yapıldı (yerel `189cb0d`; ClaudoraRelease çakışması kronolojik çözüldü; repo `CLAUDE.md` `claudeMdExcludes` ile yüklenmiyor). **20:37:** kullanıcı kararıyla repo `CLAUDE.md` silindi ve 2026-12-03 çalışması yerel dala commit'lendi (docs commit, etiket yok, push yok; `git log -1`). **Test Alanı planı değişti:** kullanıcı + yigityvz Efe'nin planını devralıyor; beğenilen feature'lar kullanıcının versiyonuna, kullanıcının tasarladığı aracı bozmadan, her feature için ayrı alt araç klasöründe özelleştirilerek eklenecek → fizibilite araştırması önerildi (plan: `Docs\PLAN_EKIP_INCELEME.md`). Sonra Faz 1b (yalnız öğrenme). Kullanıcı: Test Alanı feature seçmek için; **oyun akışını değiştirmemeli**. Önceki önerilen sıra: (1) yigityvz'in 2026-11-24 değişiklikleri (`upstream/cloudora-bahadir` = `upstream/main` + PR #2 birleştirmesi; yerel dal 2 commit geride; bu dosyaya +10 satır eklenmiş → yereldeki 2026-12-03 değişiklikleriyle **çakışabilir**), onayla yerel dala alınması; (2) Efe'nin `cloudora-efe` / `efe-test-alani` dalları (Test Alanı bölgeleri 25–31) — **yalnızca incele, onaysız ekleme yok**; (3) `cloudora-yigit` (iOS referans tabanı).
+- Okuma yolu:
+  1. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (fazlar; işaretli olmayan ilk faz)
+  2. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §2 (Efe kuralı, push kuralları)
+  3. `git log` / `git diff 5a838a1 upstream/cloudora-bahadir` → özellikle `Docs/SONRAKI_ADIMLAR.md`, README, bu dosyadaki ek
+  4. `git log upstream/cloudora-efe` ve Efe'nin devir belgesi (commit `0fc0a6c`)
+
+### 2. Çerçeve kurulumunun commit'i ve CLAUDE.md ayrıntıları
+- Kalınan yer: 2026-12-03 kurulum bitti ve yerel dala commit'lendi (push ayrı onay bekliyor; akış §2: `cloudora-bahadir` + `origin` main, sonra `main`'e PR). CLAUDE.md gözden geçirmesi (19:53): madde 1 (amaç satırı) inceleme sonrasına kaldı; madde 2 kararlaştı (testler yalnız gerektiğinde; uygulandı); madde 3 kararlaştı (CLAUDE.md git dışında kalır); madde 4 (yeni tetikler) incelemeyle birlikte — plan tetiği eklendi. Repoya girecekler: `Cloudora\kurallar.md`, `Cloudora\kararlar.md`, `Cloudora\Docs\PLAN_EKIP_INCELEME.md`, bu dosya, `ClaudoraRelease.md` (2026-10-24 "Push tamamlandı" kaydı da hâlâ commit'siz). Commit/versiyon ve push ayrı onay ister. Kullanıcı `CLAUDE.md` içeriğinin "detaylarını konuşuruz" dedi → taslak yazıldı, gözden geçirme bekliyor. `Docs\Cloudora 1–100 Şablonu.html` bilerek commit dışı.
+- Okuma yolu:
+  1. `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md`
+  2. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` (2026-12-03 kayıtları)
+
+### 3. Kapanış betiği değişikliklerinin kaynak projelere aktarılması (kullanıcı kararı)
+- Kalınan yer: Cloudora'daki betik 4 ekle (Markdown başlık, `yeni_ustte`, `%USERPROFILE%`, bütün dosyalarda yazım saati kontrolü) kaynaktan farklı (85 test). Kullanıcı yazım saati eksiğinin "diğer projelerde de" olduğunu teyit etti; kaynaklara aktarma kararı onda. 2026-12-03: kullanıcı isteğiyle üç projeye bildirim bırakıldı: `C:\Dev\mikrodenetleyiciProje\kontrol\BILDIRIM-cloudora-ekleri.txt`, `C:\Dev\buyukVeriProje\kontrol\BILDIRIM-cloudora-ekleri.txt`, `C:\Dev\repoAnaliz\kontrol\BILDIRIM-cloudora-ekleri.txt` (kaynak kopya `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\BILDIRIM-cloudora-ekleri.txt`). `C:\Dev\mikrodenetleyiciProje\kontrol\`, `C:\Dev\buyukVeriProje\kontrol\`, `C:\Dev\repoAnaliz\kontrol\`'e aktarılsın mı, kullanıcı seçecek. Ayrıca masaüstündeki çerçeve metni D.1'de kaynak olarak `buyukVeriProje`'yi gösteriyor; en güncel sürüm `mikrodenetleyiciProje`'de (çerçeve metninin güncellenmesi kullanıcıda).
+- Okuma yolu:
+  1. `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\kapanis-kontrolu.md` (DURUM satırları)
+  2. `C:\Dev\mikrodenetleyiciProje\acik-konular.md` (oradaki aynı türden açık konu)
+
+### 4. Dünya Atlası (101–500) seçimi — kullanıcı kararı bekliyor
+- Kalınan yer: 2026-10-24 fikir sayfası hazır (18 tema, 91 feature, 19 element); kullanıcı sayfadaki "Seçimlerimi kopyala" metnini verecek. Kod yok.
+- Okuma yolu:
+  1. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\TEMA_ATLASI.html` (Artifact `https://claude.ai/artifact/BF7Zfaht3rRVqXJB1YPcWd`)
+  2. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\ClaudoraRelease.md` (2026-10-24 10:31–10:37 kayıtları)
+
+### 5. Coin Ekonomisi seçimi — kullanıcı kararı bekliyor
+- Kalınan yer: 2026-10-24 sayfa hazır (43 seçenek, önerilen 8'li set, Pazar sekmesi, hesaplayıcı); reklamla alınanlar bugünkü gibi kalıyor. Seçim bekleniyor.
+- Okuma yolu:
+  1. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\COIN_EKONOMISI.html` (Artifact `https://claude.ai/artifact/NDx1ocDRYUs1Lo1mfseBYR`)
+  2. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\ClaudoraRelease.md` (2026-10-24 10:45–10:59 kayıtları)
+
+### 6. Temalar ve dünya resimleri (kullanıcı: "daha sonra")
+- Kalınan yer: başlanmadı. Dünya görselleri, arka planlar, tema adları/tasarımı; resimler düşük çözünürlüklü (aşama ~772×1300, S24 FE'de ~1,8× büyüyor) → yigityvz'den Figma 2×/3×. Kendiliğinden başlanmaz.
+- Okuma yolu:
+  1. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\IOS_FARKLARI.md` (açık v4 kararları)
+  2. Konu 4 (Dünya Atlası) ile birlikte ele alınır.
+
+### 7. Oyun içi küçük açıklar (fikir / sonra)
+- Kalınan yer: hiçbirine başlanmadı.
+  - Kurtuluş ekranında üst/alt gri şerit (Android) — kullanıcı "şimdilik boş ver".
+  - Çıkmazı fark ettirme: oyuncu çözemediğini anlamakta zorlanabilir; ileride mantıklı çözüm parlasın.
+  - Hamle logu yok: oyun hamleleri tek tek yazmıyor; kalibrasyon için eklenebilir.
+  - Gevşetilen 6 bölüm (5 renk; 64, 74, 84, 89, 94, 99): havuz büyütülerek azaltılabilir.
+  - Başarısızlık ekranı v4.1 metinleriyle telefonda görülmedi (Editor'de görüldü).
+  - Telefonda henüz doğrulanmamış (yigityvz'in 2026-11-24 listesinden, bilgi olarak): No Moves paneli, can/coin/hak ücretleri, kayıt yükseltme/kurtarma, arka plan/ön plan, yoğun tahta, azaltılmış hareket.
+  - v3'ten kalanlar: Shuffle çözücüsünün büyük tahtada 200.000 sınırı (ölçümde sorun yok), World ekranı / Shuffle seçim modu tartışması, zorluk sembolü sprite değil yazı.
+- Okuma yolu:
+  1. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\V41_TASARIM.md` §11 (ileride yapılacaklar)
+  2. Bu dosya §6 (kod haritası)
+
+### Bilinen tutarsızlıklar / zararsız kalıntılar (konu değil, bilgi)
+- `PuzzleSolver.ReachabilitySearch` (oyunda kullanılmıyor, testleri var), `LevelCandidateSelector` `backupCount`, `LevelDefinition.difficultyBand`.
 
 ## 10. Bu dosyanın bakımı
-Önemli bir karar, yeni bir kaynak doküman, parça tamamlanması ya da oturum kapanışında bu dosya (özellikle §0) güncellenir ve değişiklik `ClaudoraRelease.md`'ye yazılır.
+2026-12-03'ten itibaren **her iş adımının sonunda**, log kaydıyla aynı anda §0 (son durum) ve §9 (açık konular, okuma yollarıyla) güncellenir (`Cloudora\kurallar.md` 12–13); bir bilgi değişince onu içeren bütün dosyalar aynı adımda güncellenir. Değişiklik `ClaudoraRelease.md`'ye yazılır, ardından kapanış betiği çalışır. Her push'tan önce bu dosya güncellenip commit'lenir.
