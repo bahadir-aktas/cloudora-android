@@ -38,6 +38,45 @@ Yeni kural: genel kapsamdaysa `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\k
 
 ---
 
+## [2026-12-03 22:26:13 İstanbul (UTC+3)] Feature tasarımı: "yapmak için yapmayacaksın"
+- **Karar (kullanıcı):** feature'lar ileride (ayrı oturumlar, yakın tarih) Claude ile birlikte tasarlanacak; bu oturumda konuşulanlar (22:12:50 kaydı) o tasarımda esas. Temel ilke: **"yapmak için yapmayacaksın"** — her feature'ın gerçek bir oynanış amacı olmalı.
+- Yazıldığı yerler: kalıcı hafıza `feature-direction.md` (projeye özgü yön), `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` "Ne zaman ne okunur" (feature tasarlanacaksa), `Docs\PROJE_HAFIZASI.md` §0 ve §9 konu 1, `Docs\PLAN_EKIP_INCELEME.md` DURUM.
+- Onay: kullanıcı (22:26:13 mesajı).
+
+## [2026-12-03 22:12:50 İstanbul (UTC+3)] Efe'nin feature'ları: kullanıcı + yigityvz ilk değerlendirmesi
+- **Kaynak:** kullanıcının yapıştırdığı "Yiğit - Bahadır yorum" notu (numaralar özet sayfasındaki kart numaraları). **Düzeltme (kullanıcı, 22:22):** "9-prizma" yanlış yazılmış; beğenilen **8 Prizma**, 9 Çisenti **beğenilmedi**.
+- **Düzeltmeler ve netleştirmeler (kullanıcı, 22:22):**
+  - **Düşünen oyuncu yaklaşımı korunur.** Claude'un "elenenlerde zorluk ileriyi planlamaktan/stratejiden geliyor" çıkarımı yanlıştı: v4.1'in düşünen oyuncu (2–3 hamle ileri bakma, tuzak) anlayışı oyunun parçası; eleştirilen, Efe'nin mekaniklerinin getirdiği **farklı bir düşünce yapısı / ayrı oyun modu** gibi strateji.
+  - **İnce Bulut** düşünülebilir, olabilir.
+  - **Fırtına Sayacı** genel değil, belki **temaya özgü bir kural**; illa bölümü bitirmesi gerekmez, ne olabileceği ayrıntılı düşünülmeli; mantıklı ve oynanış amacı olmalı. 30–40–50 bölüm boyunca oyunu bitiren, dengesiz bir şey olursa sıkar.
+  - **Ölçüt keskin olmamalı:** Claude'un önerdiği "feature testi" çok kısıtlayıcıydı (gördüğümüz örnekler saçma olduğu için öyle çıktı). Kararlar tasarımı **yönlendirmeli, sınırlandırmamalı**; yalnız birkaç şeyde sınır çizilir.
+  - **31 feature'ın hepsine bakıldı**; yalnız beğenilenlere yorum yazıldı (önceki "bazılarına hiç bakmadık" ifadesi "dikkate değer bulmadık" anlamındaydı).
+  - **Şu an uygulama yok;** kullanıcı konuşulanları oturum açıkken bildirdi.
+- **Ayrım:** genel özellik / temaya özgü özellik olarak ayrılmalı; ileride birleşir.
+- **Engel ve kilit:** 11 Mühürlü Bulut — kesin olmalı · 12 İnce Bulut — olabilir, tasarımı ayrıntılı düşünülmeli (soru: 11 ve 15 varken 12'nin esprisi ne? — Claude'un cevabı: engel değil kısıtlı yardımcı; 2 boş ile 1 boş arasında "1,5 boş" zorluk basamağı) · 15 Fırtına Sayacı — ilk notta "genel özellik"; 22:22'de "belki temaya özgü, bitirmesi şart değil, ayrıntılı düşünülecek" (yukarıda).
+- **Havayı değiştiren:** 4 Hortum — algoritma iyi tasarlanırsa eklenir, beğenildi · 8 Prizma — her türlü eklenir, algoritma önemli · 13 Ayna, 14 Değirmen — denenmeli, şu an olumsuz.
+- **Sıra ve zaman:** 19 Bülten — bakılmalı · 24 Nefes Alan Bulut — denenebilir, yaratıcılık/vizyon katılmalı.
+- **Elenen:** "Tüpler arası" grubunun tamamı; "Farklı oynanış" grubunun tamamı (bu kadar şeyin birlikte gelmesi düşünülemez); yorum yazılmayan diğerleri (hepsine bakıldı).
+- **Bizim kodda karşılığı olanlar (bilgi, Claude):** `Locked` ≈ 11 Mühürlü (kodda hazır, 1–100'de kullanılmıyor); bölüm aracı/çözücü modifier'ları henüz hesaba katmıyor — feature eklenirken asıl iş bu.
+- **Genel ilke (kullanıcı):** kitle her yaştan; oyunun özündeki mantık (bulut taşıma) korunmalı; karmaşıklık artmamalı, ufak bir zorluk getirmeli; çoğu "yapmak için yapılmış", bir kısmı stratejiye dönüyor; çoğu ayrı bir oyun modu gibi, farklı düşünce yapısı istiyor — istenmiyor. Oyunun mantığı aynı kalacak; temaya özgü ufak değişiklik.
+- Onay: kullanıcı + yigityvz (22:12 mesajı). Claude'un çıkarımı ve önerisi kullanıcıya sunuldu (karar değil).
+
+## [2026-12-03 21:23:15 İstanbul (UTC+3)] Test Alanı'nın görülme biçimi ve özet sayfası kararları (20:53–21:20)
+- **Temalar ve Efe'nin eksik dosyaları Slack'te;** kullanıcı getirecek (20:53). Kendiliğinden aranmaz.
+- **Nasıl oynanacağı sonra; önce içerik genel olarak bilinsin** (20:53). Amaç: yigityvz'in isteğiyle "Efe ne yapmış" (21:00).
+- **Editor yeterli** (21:08): önemli olan fikri görüp beğenmek; oyun içi kalite ve görüntü, bölüm tasarımında irdelenecek. Seçenekler: telefon APK (önerilmişti) · Editor (seçildi) · ikisi.
+- **Kayıt adı paylaşımı oynamadan önce hatırlatılacak** (21:08; kalıcı hafıza). **Geliştirici modu** (yalnız yeni bölümleri oynamak, ilk 100'ü atlamak) fikir olarak not (PROJE_HAFIZASI §9 konu 6b).
+- **Feature özeti sayfası** (21:08 isteği): liste + görsel; biçim Claude'a bırakıldı. 21:16: Claude'un eklemeleri Efe'nin içeriğinden ayrı ve işaretli olmalı → kural cümleleri birebir alıntı, eklemeler "Ekleme" etiketi ve kesikli çerçeveyle. Bunun genel kural olarak `kurallar.md`'ye eklenmesi ("başkasının içeriği ile Claude'un eklemesi her belgede ayırt edilir") **önerildi, kullanıcı kararı bekliyor**.
+- Onay: kullanıcı (20:53–21:20 mesajları).
+
+## [2026-12-03 20:46:37 İstanbul (UTC+3)] PR yalnız oyun değişince; Test Alanı ayrı test kopyasında; tasarımcının temaları
+- **PR kuralı (projeye özgü → `Docs\PROJE_HAFIZASI.md` §2):** `main`'e PR yalnız oyun değiştiğinde. Kullanıcı: "maine pr açılması gereken durum oyunun değiştiği durumlar". 2026-12-03 push'u (docs) için PR açılmadı.
+- **Test Alanı:** Efe'nin bölüm tasarımı önemsiz; beğenilen feature ileride kendi algoritmamızla ve zorluk dengesiyle eklenecek. Şimdi yalnız test için; "oyundan ayrı bir yere eklemen elzem. yanlışlıkla bile olsa karışmamalı."
+  - Seçenekler: ayrı klasörde bağımsız klon, push kapalı (seçildi — tam yalıtım) · bizim repoda ayrı dal (dal değiştirirken karışma riski) · ayrı worktree (`.git` ortak).
+  - Sonuç: Faz 2 ve 2F ertelendi; yeni Faz T (`Docs\PLAN_EKIP_INCELEME.md`).
+- **Tasarımcı arkadaşın temaları oyuna eklenecek** (not; §9 konu 6a). Efe'nin görselleri tasarımcının olabilir (kullanıcı tahmini).
+- Onay: kullanıcı ("engelleyecek bir şey yoksa başla").
+
 ## [2026-12-03 20:37:05 İstanbul (UTC+3)] Repo CLAUDE.md silindi; 2026-12-03 çalışması commit'lendi
 - **Karar:** yigityvz'in repo kökündeki `CLAUDE.md`'si silinir. Kullanıcı: "yiğitin claude md si zaten efe için yazıldı. önemi yok. silebilirsin bile. uygun notla." Not: `Docs\PROJE_HAFIZASI.md` §0A ve §2, commit mesajı. Diğer ekip dosyaları silinmez (yalnız yok sayılır).
   - Yan etki (kullanıcıya söylendi): README, EKIP_ONBOARDING, DOSYA_OKUMA_HARITASI'ndaki `CLAUDE.md` bağlantıları boş kalır; bilerek dokunulmadı, `main`'e PR'da yigityvz görür.

@@ -5,6 +5,83 @@ Claude Code tarafından bu projede yapılan her işlemin kaydı. En yeni kayıt 
 
 ---
 
+## [2026-12-03 22:30:33 İstanbul (UTC+3)] Kapanış taraması (2.) temiz; belge commit'i ve push (kullanıcı onayı)
+- **Tarama:** betik TEMİZ, 85 test OK; 21:23 sonrası 4 mesaj karşılandı (22:19 ve 22:22 aynı metin, bir kez işlendi); eskimiş ifade yok ("Faz 4 (feature seçimi)" fazın adı); yollar tamam (`Efe-TestAlani\_slack\` bilerek henüz yok); hafıza dizini tutarlı.
+- **Commit (yerel `bahadir-claude-versions`, `f1a0434` üstüne, etiket yok):** `ClaudoraRelease.md`, `Docs/PROJE_HAFIZASI.md`, `Docs/PLAN_EKIP_INCELEME.md`, `kararlar.md` — Efe'nin Test Alanı incelemesi, ayrı test kopyası, feature özeti, kullanıcı + yigityvz değerlendirmesi, feature tasarımı ilkesi. Oyun dosyası yok. Commit dışı (kural): `ProjectSettings.asset`, URP ayarı, `Docs/Cloudora 1–100 Şablonu.html`.
+- **Push (kullanıcı: "benim kısımlarıma pushla, merge yok"):** `upstream` `cloudora-bahadir` + `origin` `main`; yalnız ileri sarma, force yok, birleştirme yok, `main`'e PR yok (oyun değişmedi).
+
+## [2026-12-03 22:26:13 İstanbul (UTC+3)] Feature tasarımı ilkesi kaydedildi; plan ve hafıza güncel duruma getirildi
+- Kullanıcı: ileride feature'lar birlikte tasarlanacak, konuşulanlar önemli, "yapmak için yapmayacaksın"; "loglarını detaylı al, düzeltmelerini yap".
+- Güncellenen: `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\feature-direction.md` (temel ilke, yakın tasarım oturumları) + `MEMORY.md`; `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` (yeni tetik: feature tasarlanacaksa); `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (DURUM bloğu; Faz 0, 1b, 4 bitti işaretlendi — eksikti; Faz 2/3/2F gereksiz, Faz 5 yerine tasarım oturumları); `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` (§0 son durum, §9 konu 1 sıradaki iş + okuma yolu); `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 22:26:13.
+
+## [2026-12-03 22:22:28 İstanbul (UTC+3)] Feature değerlendirmesine kullanıcı düzeltmeleri
+- Düzeltilenler (`C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 22:12:50 kaydı güncellendi): beğenilen 8 Prizma (9 Çisenti değil); düşünen oyuncu yaklaşımı korunur (Claude'un "strateji kötü" çıkarımı yanlıştı); İnce Bulut olabilir; Fırtına Sayacı belki temaya özgü, bitirmesi şart değil; ölçüt yönlendirmeli, sınırlamamalı; hepsine bakıldı; şu an uygulama yok.
+- Yeni hafıza: `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\feature-direction.md` (+`MEMORY.md`). `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §9 konu 1.
+
+## [2026-12-03 22:12:50 İstanbul (UTC+3)] Kullanıcı + yigityvz feature değerlendirmesi kaydedildi; çıkarım ve öneri
+- Seçimler ve ilkeler: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 22:12:50. Numara uyuşmazlığı ("9-prizma" → kartta 8) kullanıcıya bildirildi.
+- Bizim koddaki karşılıklar incelendi (salt okuma): `Cloudora\Assets\_Cloudora\Scripts\Modifiers\CloudModifierRules.cs` — `Locked` (bir hazne tamamlanınca açılır ≈ 11 Mühürlü), `Wind` (kaynaktan en çok 1 ≈ 9 Çisenti), `Frozen` (N hamle kaynak olamaz), `Fog`/`Night` (içerik gizli), `Rainbow` (boş). 1–100'de kullanılmıyorlar; bölüm aracı/çözücü modifier'ları hesaba katmıyor (v1'den bilinen açık).
+
+## [2026-12-03 21:23:15 İstanbul (UTC+3)] Oturum kapanış taraması (D.3) ve düzeltmeler
+- **Betik:** TEMİZ; 25 değişen dosyanın hepsi log'da. Betiğin göremediği değişiklikler elle kontrol edildi ve log'da var: `git rm CLAUDE.md` (20:37:05), değişkenli yolla kopyalanan 3 bildirim dosyası (20:18:14), scratchpad dosyaları (geçici; kalıcı kopyalar `_ozet\`).
+- **Kullanıcı mesajları (24) tek tek karşılaştırıldı** (`C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\son-oturum-mesajlari.md`): hepsi yapılmış ya da açık konu olarak yazılı; açıklar: CLAUDE.md amaç satırı, özet sayfası girişinin kısaltılması sorusu.
+- **Bulunan ve düzeltilen eskimiş bilgiler:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §0 ("push yok", "yerel koda alınmadı") ve §9 konu 1–2 ("yerele alınmaz", "push onay bekliyor"; gün içi eklemelerle karışmıştı) güncel duruma göre yeniden yazıldı; §3'e `Efe-TestAlani\_ozet\` ve yerel `BahadirOnizleme.cs` eklendi. `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` Faz 1 notuna sonraki ff/silme kararları eklendi. `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\kapanis-kontrolu.md` hariç klasör listesine `Efe-TestAlani` (ayar.json'da vardı, metinde yoktu). `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md` "Ne zaman ne okunur"a 3 tetik (özet sayfası, test kopyasını Editor'de açmadan önce kayıt hatırlatması, bildirim dosyası) — kural 15 eksiği.
+- **Hafıza:** `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\change-log-file.md` (eski "main'e birleştirme önerme" cümlesi geçersiz işaretlendi), `v4-themes-to-update.md` (temalar Slack'te, tasarımcı).
+- **Kararlar:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 21:23:15 (20:53–21:20 kararları eksikti). **Kendi hatam:** ilk yazımda "eklemeler ayrılsın" kararını kendiliğimden genel kural ilan etmiştim; öneriye çevrildi, kullanıcıya soruldu.
+- `kullanilmayacak-ifadeler.txt` için güvenli aday bulunmadı (eskimiş ifadeler yalnız tarihçe dosyalarında; bağlama göre meşru olanlar eklenmez).
+
+## [2026-12-03 21:20:21 İstanbul (UTC+3)] Feature özeti sürüm 3 telefonda yeniden denendi
+- playwright-cli, tek dosyalık `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\_ozet\Efe-Test-Alani-Ozet.html` (yerel sunucu, iş sonunda kapatıldı). Telefon 360 px: taşan öğe yok, filtre tek satır (56 px), 31 kart, 7 "Ekleme" etiketi; koyu tema okunaklı. Masaüstü 1280 px taşma yok. Konsol: yalnız yerel favicon 404. Gözlem: telefonda ilk karta gelmeden ~2 ekran giriş var (kullanıcıya sunuldu). Dosya değişmedi.
+
+## [2026-12-03 21:16:31 İstanbul (UTC+3)] Feature özeti: eklemelerim Efe'nin içeriğinden ayrıldı
+- Kullanıcı: "senin eklediklerin belli olsun … belirt, Efe'den ayrılsın".
+- **Kendi hatam:** Karma ve Canlı Hava kartlarında Efe'nin kural cümlesine kendi açıklamamı parantezle eklemiştim. Düzeltildi: kural cümleleri alıntı biçiminde ve katalogla birebir (makineyle karşılaştırıldı: 31/31 `SandboxCatalog.cs` `Rule` metniyle aynı); açıklamalar ayrı "Ekleme" notuna taşındı.
+- **İşaretleme:** başta gösterge ("Efe'nin yaptığı" / "Bu sayfada eklenenler"); eklemeler kesikli turuncu çerçeve + "Ekleme" etiketi (giriş ve özet kutuları, grup etiketleri/filtre, kart notları, alt açıklama; sekme simgesi göstergede anılıyor).
+- **Kendi hatam 2:** yeniden üretim, telefon filtre düzeltmesini sildi (çıktıya yazılmıştı, şablona değil); şablona eklendi.
+- Artifact sürüm 3; dosyalar `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\_ozet\` (`efe-test-alani.html`, `Efe-Test-Alani-Ozet.html` tek dosya, `efe_ozet_uret.py`, `efe_ozet_sablon.html`).
+
+## [2026-12-03 21:14:56 İstanbul (UTC+3)] Feature özeti tek dosyalık HTML
+- Kullanıcı: "html olarak indiremiyorum" (Artifact sayfası indirme vermez). 62 görsel base64 ile gömülü, kendi iskeleti olan tek dosya: `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\_ozet\Efe-Test-Alani-Ozet.html` (1,9 MB); tarayıcıda açıldı.
+
+## [2026-12-03 21:12:39 İstanbul (UTC+3)] Feature özeti sayfası telefonda denendi; filtre satırı düzeltildi
+- **Soru:** "html ve mobile uygun mu". playwright-cli ile denendi (yerel `python -m http.server` + yayın iskeletini ekleyen geçici test kopyası; ikisi de iş sonunda kapatıldı/silindi).
+- **Telefon (360 px):** yatay taşma yok, tek sütun, 31 kart, görseller yükleniyor; konsolda yalnız yerel favicon 404'ü. **Kusur:** üstte yapışık filtre düğmeleri 3 satır (~130 px) yer kaplıyordu → 640 px altında tek satır, yana kaydırılan şerit yapıldı; sonrası 56 px. **Masaüstü (1280 px):** 3 sütun, taşma yok.
+- Artifact sürüm 2 (`https://claude.ai/artifact/BHDhFQgQJm9d5cSqtuBTXk`); kalıcı kopya güncellendi: `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\_ozet\efe-test-alani.html`.
+
+## [2026-12-03 21:08:04 İstanbul (UTC+3)] Efe'nin Test Alanı feature özeti sayfası
+- **Kullanıcı:** Editor yeterli; aynı isim konusunu hatırlat; geliştirici modu fikri; "feature'lardan kısaca bahset, liste şeklinde, görsel de olur; baktığımızda fikir anlaşılsın" (Yiğit için).
+- **Ekranlar (yalnız test kopyasında):** yeni yerel `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\Assets\_Cloudora\Editor\Sandbox\BahadirOnizleme.cs` (+`.meta`; Efe'nin `SandboxPreview.Capture`'ını 31 bölge için çağırır) → Unity batch (grafikli) → 62 PNG `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\Logs\SandboxPreview\tum\`. `PASS 31`. Ana oyun kaydı değişmedi (2026-10-19).
+- **Sayfa:** üretici `efe_ozet_uret.py` + şablon (görselleri 360 px JPEG'e küçültür) → Artifact `https://claude.ai/artifact/BHDhFQgQJm9d5cSqtuBTXk` (özel). Kalıcı kopya: `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\_ozet\`.
+- **Kurallar/hafıza:** `C:\Dev\ClaudeProjects\Android-Cloudora\.claude\settings.local.json` `claudeMdExcludes`'a kopyadaki `CLAUDE.md` eklendi (kopyada dosya okununca yigityvz'in CLAUDE.md'si bağlama yüklenmişti; talimatları uygulanmadı). Yeni hafıza `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\efe-testalani-save-name.md` (+`MEMORY.md`). `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §0, §9 konu 6b (geliştirici modu); `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` Faz T.
+
+## [2026-12-03 21:00:15 İstanbul (UTC+3)] Test kopyasının EditMode sonucu; kayıt paylaşımı riski; OKUBENI okundu
+- **EditMode (kopya `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\`, 20:4x'te başlatılmıştı):** 265 / 261 / 0 / 4, süre ~610 sn. Atlanan 4: 2 grafik gerektiren (`-nographics`), 2 elle ölçüm/elle oynanış → Efe'nin 265/263/0/2'siyle uyumlu. Sonuç `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\Logs\editmode-ilk.xml`. Kopyada Unity'nin `UniversalRenderPipelineGlobalSettings.asset` gürültüsü `git checkout` ile geri alındı (kopya temiz).
+- **Risk (kural 9c):** kopya ana projeyle aynı ürün adını taşıdığı için Editor Play Mode'da ana oyunun Editor kaydını ve PlayerPrefs'ini paylaşır. Kontrol: `%USERPROFILE%\AppData\LocalLow\YigitYvz\Cloudora\cloudora-save.json` (+`.bak`) 2026-10-19 tarihli, dokunulmadı; yalnız Unity test aracının `%USERPROFILE%\AppData\LocalLow\YigitYvz\Cloudora\TestResults.xml` dosyası yenilendi (oyun verisi değil). Oynamadan önce ayırma önerildi.
+- **Okunan:** `%USERPROFILE%\AppData\Local\Temp\OKUBENI.txt` (Efe'nin paket notu), `%USERPROFILE%\Desktop\Screenshot_1.png` (zip içeriği: proje klasörü), Efe dalındaki `GUNCEL_DURUM.md` "Efe dalları" ve `PROJE_HAFIZASI.md` 0B ekleri (`git diff`).
+- Güncellenen: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` Faz T.
+
+## [2026-12-03 20:53:36 İstanbul (UTC+3)] OKUBENI/Sunum/APK GitHub'da yok; temalar Slack'te
+- `git fetch upstream` + 5 dalın (`cloudora-bahadir`, `cloudora-efe`, `cloudora-yigit`, `efe-test-alani`, `main`) dosya listesi: `OKUBENI.txt`, `Cloudora_v4.5.0_Sunum.html`, APK yok; yerel `Efe - APK lar` / `Efe-inceleme` klasörlerinde de yok (orada yalnız Ekim APK'ları v3.2/v4.0/v4.3.1).
+- Kullanıcı: temalar ve Efe'nin eksik dosyaları Slack'te; kullanıcı getirecek.
+- Güncellenen: `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §9 konu 6a, `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` Faz T.
+
+## [2026-12-03 20:46:37 İstanbul (UTC+3)] Efe'nin Test Alanı ayrı test kopyasına alındı; PR kuralı; tasarımcı temaları notu
+- **Klon:** `git clone --branch efe-test-alani --single-branch https://github.com/yigityvz/cloudora-android.git` → `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\` (`d209840`; 102 LFS dosyasının hepsi indi; 89 MB). `git remote set-url --push origin PUSH_KAPALI__...` → bu kopyadan push yapılamaz. `Cloudora\` reposu ve `bahadir-claude-versions` dalı değişmedi.
+- **Unity:** kopyada EditMode testleri arka planda başlatıldı (`-batchmode -nographics -runTests`; sonuç `C:\Dev\ClaudeProjects\Android-Cloudora\Efe-TestAlani\Logs\editmode-ilk.xml`, log `...\Logs\editmode-ilk.log`); bu ilk açılışta `Library\` de üretilir.
+- **Kapanış betiği:** `C:\Dev\ClaudeProjects\Android-Cloudora\kontrol\ayar.json` hariç klasörlere `Efe-TestAlani` eklendi.
+- **Kayıtlar:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` (§0, §2 PR kuralı, §3 tablo, §9 konu 6a), `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` (Faz 2/2F ertelendi, Faz T), `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 20:46:37; hafıza `%USERPROFILE%\.claude\projects\C--Dev-ClaudeProjects-Android-Cloudora\memory\change-log-file.md`, `efe-apk-inspect-only.md`.
+
+## [2026-12-03 20:39:26 İstanbul (UTC+3)] Faz 1b: Efe'nin Test Alanı okundu (yalnız okuma)
+- Kaynak: `upstream/efe-test-alani` (`d209840`) / `upstream/cloudora-efe` (`8b7dcc6`) — `072606c` + 8 commit, 73 dosya. `git show`/`git diff` ile; çalışma ağacı değişmedi, hiçbir şey alınmadı.
+- Okunan: `Docs/TEST_ALANI_PLANI.md`, `EfeRelease.md` (tamamı), `SandboxCatalog.cs` anlatım cümleleri, `PuzzleController` / `WeatherType` / `MainMenuController` farkları; diğer ortak dosyalar satır sayısıyla.
+- Sonuç (31 mekanik listesi, kendi çözücüsü, test durumu, akışı etkileyebilecek 5 nokta, 2F bulgusu): `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md` "Faz 1b sonucu". `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` §9 konu 1.
+
+## [2026-12-03 20:39:26 İstanbul (UTC+3)] Push tamamlandı (kullanıcı onayı: "push et")
+- Push öncesi `fetch`: uzaklar değişmemişti; ikisi de HEAD'in atası (ileri sarma).
+- **upstream** (yigityvz/cloudora-android) `cloudora-bahadir`: `189cb0d..f1a0434`. **origin** (bahadir-aktas/cloudora-android) `main`: `5a838a1..f1a0434`. Force yok, yeni etiket yok; `git ls-remote` ile ikisi de `f1a0434`.
+- `main`'e PR henüz açılmadı (kullanıcıya soruldu). Bu kayıt push'tan sonra yazıldı, commit'lenmedi (bir sonraki commit'le gider).
+- Sıradaki: Faz 1b (Efe'nin Test Alanı, yalnız okuma) — `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PLAN_EKIP_INCELEME.md`.
+
 ## [2026-12-03 20:37:05 İstanbul (UTC+3)] Repo CLAUDE.md silindi; günün çalışması yerel dala commit'lendi
 - **Silme (kullanıcı kararı):** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\CLAUDE.md` (`git rm`; yigityvz'in Efe için yazdığı giriş). README / EKIP_ONBOARDING / DOSYA_OKUMA_HARITASI bağlantıları boş kaldı (bilerek). `claudeMdExcludes` ayarı yerinde bırakıldı.
 - **Notlar:** `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\Docs\PROJE_HAFIZASI.md` (§0, §0A notu, §2, §9 konu 1–2), `C:\Dev\ClaudeProjects\Android-Cloudora\CLAUDE.md`, `C:\Dev\ClaudeProjects\Android-Cloudora\Cloudora\kararlar.md` 20:37:05.
